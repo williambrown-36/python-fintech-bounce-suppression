@@ -1,0 +1,19 @@
+# python-fintech-bounce-suppression
+
+> Typed Python payment workflow for hard-bounce suppression and audit notices.
+
+## What this repository proves
+
+User outcome: A typed payment event becomes a risk-sensitive outreach decision with an audit notice.
+Use case: bounce-suppression
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `InfraiClient`
+
+Infrai capabilities used: email.suppression.check, email.send
+Runnable entry points: see README.md
+Verification sources: `tests/test_suppression_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
